@@ -1,0 +1,23 @@
+{
+  "name": "octadig-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "node scripts/check-setup.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "nodemailer": "10.6.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
