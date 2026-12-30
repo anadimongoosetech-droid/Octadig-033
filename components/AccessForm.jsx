@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { CONTACT_FALLBACK_EMAIL } from "../lib/config";
+import { trackLead } from "../lib/tracking";
 
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
@@ -36,6 +37,7 @@ export default function AccessForm() {
       });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.ok) throw new Error(j.error || "failed");
+      trackLead();
       form.reset();
       setDone(true);
       setStatus({ kind: "ok", text: "Thank you. We have your note and will reply personally." });

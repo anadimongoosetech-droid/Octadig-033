@@ -1,4 +1,5 @@
 import "./globals.css";
+import Tracking from "../components/Tracking"; 
 
 // Absolute address used for link-preview images. Set NEXT_PUBLIC_SITE_URL in .env.local to the live site address.
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
@@ -24,7 +25,10 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;800&family=JetBrains+Mono:wght@400;500&display=swap"
         />
       </head>
-      <body>{children}</body>
+      <body>
+  {children}
+  <Tracking />
+</body>
     </html>
   );
 }
