@@ -1,7 +1,6 @@
 import Header from "../components/Header";
 import RegulationsHero from "../components/RegulationsHero";
 import HeroMain from "../components/HeroMain";
-import NewsTicker from "../components/NewsTicker";
 import TrustedBy from "../components/TrustedBy";
 import Workflow from "../components/Workflow";
 import LiveDemo from "../components/LiveDemo";
@@ -32,9 +31,7 @@ export default function Page() {
           <RegulationsHero />
           <HeroMain />
           <TrustedBy />
-          <div className="nt-home">
-            <NewsTicker />
-          </div>
+          <div style={{ height: "64px" }} />
         </div>
         <Workflow />
         <LiveDemo />

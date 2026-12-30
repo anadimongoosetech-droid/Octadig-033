@@ -4,7 +4,7 @@ Marketing site for Octadig, converted from the static build to Next.js (App Rout
 
 ## Run it
 
-For the backend setup (Strapi, email, booking), read **BACKEND-GUIDE.md**.
+For the backend setup (email, booking, social links), read **BACKEND-GUIDE.md**.
 
 ```bash
 npm install
@@ -66,7 +66,3 @@ All text and links live in `lib/safety-guide-data.js`. Add a document by adding 
 ### Organisation logos
 
 Official logos are trademarks of each organisation, so they are not bundled. To show one, save the file from the organisation's own press or brand page into `public/logos/` and add `logo: "/logos/nsa.svg"` to that organisation in `lib/safety-guide-data.js`. Country flags (from the MIT-licensed flag-icons set) are already in `public/flags/`.
-
-## News ticker (Strapi)
-
-See **BACKEND-GUIDE.md** for the short setup (Strapi, email, booking link, deploy). Run `npm run check` to see what is connected.

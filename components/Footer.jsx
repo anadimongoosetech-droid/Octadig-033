@@ -40,9 +40,6 @@ export default function Footer({ sub = false }) {
             <a className="ft-a" href={sub ? "/" : "#overview"}>
               {"Overview"}
             </a>
-            <a className="ft-a" href="/whitepaper">
-              {"Whitepaper"}
-            </a>
             <a className="ft-a" href="/safety-guide">
               {"Safety guide"}
             </a>

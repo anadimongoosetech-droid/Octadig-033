@@ -1,5 +1,4 @@
 import Header from "../../components/Header";
-import NewsTicker from "../../components/NewsTicker";
 import Footer from "../../components/Footer";
 import { BRIEF, KEY_DATES, TIMELINE, COUNTRIES, VERIFIED_ON } from "../../lib/safety-guide-data";
 
@@ -119,9 +118,6 @@ export default function SafetyGuidePage() {
     <div className="sgp">
       <div className="sgp-top">
         <Header page="safety" />
-      </div>
-      <div className="nt-strip wp-chrome">
-        <NewsTicker />
       </div>
 
       <section className="sgp-hero">
