@@ -9,7 +9,7 @@ export default function Header({ page = "home" }) {
     <header id="hs-head" className="top">
       <div className="hd-brand">
         <a className="logo hd-logo" href={sub ? "/" : "#overview"} aria-label="Octadig home">
-          <img src="/assets/octadig-logo.svg" alt="" style={{ height: "54px", width: "auto", display: "block" }} />
+          <span className="logo-blue" aria-hidden="true" />
         </a>
         <span className="hd-tag">{"Your Security Buddy in Quantum & AI Era"}</span>
       </div>{" "}

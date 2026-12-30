@@ -32,7 +32,7 @@ export default function Footer({ sub = false }) {
         >
           <div style={{ maxWidth: "360px", display: "flex", flexDirection: "column", gap: "14px" }}>
             <div className="ft-brand">
-              <img src="/assets/octadig-logo.svg" alt="Octadig" style={{ height: "54px", width: "auto", display: "block" }} />
+              <span className="logo-blue" role="img" aria-label="Octadig" />
               <span className="hd-tag">{"Your Security Buddy in Quantum & AI Era"}</span>
             </div>
           </div>{" "}

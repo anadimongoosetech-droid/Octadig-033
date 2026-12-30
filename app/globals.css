@@ -622,3 +622,5 @@ html,body{background:#fff}
 .ft-legal{display:flex;flex-wrap:wrap;align-items:center;row-gap:8px;font-size:14.5px;line-height:1.4;color:#56656f}
 .ft-legal-sep{margin-left:24px;padding-left:24px;border-left:1px solid #cfdde8}
 @media (max-width:600px){.ft-bottom{margin-top:36px;padding-top:28px;gap:22px}.ft-legal{flex-direction:column;align-items:flex-start}.ft-legal-sep{margin-left:0;padding-left:0;border-left:0}}
+/* logo: the SVG gives the shape, the colour is set here (one blue for the octopus and the name) */
+.logo-blue{display:block;height:54px;aspect-ratio:482/112;background-color:#006fae;-webkit-mask:url(/assets/octadig-logo.svg) center/contain no-repeat;mask:url(/assets/octadig-logo.svg) center/contain no-repeat}
